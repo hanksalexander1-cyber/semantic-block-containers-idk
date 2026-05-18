@@ -1,0 +1,48 @@
+header {
+  background-color: bisque;
+  margin: 0;
+}
+main {
+  border: 1px solid black;
+  padding: 5px 20px;
+}
+aside {
+  background-color: chartreuse;
+  width: 300px;
+  padding: 5px;
+}
+.container {
+  display: flex;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+  padding-left: 10px;
+  padding-right: 10px;
+  background-color: lightyellow;
+}
+nav ul {
+  display: flex;
+  margin: 0;
+  justify-content: space-between;
+  background-color: lightyellow;
+  padding: 0 10px;
+}
+
+/*In CSS, em is a relative unit of measurement that historically
+refers to the width of a capital "M" in a given typeface. In modern
+digital typography and CSS, however, it is specifically defined by the font
+size of the element or its parent.*/
+span.blue {
+  color: "blue";
+}
+
+/*targeting all elements with the class "exciting". using the "."*/
+.exciting {
+  color: red;
+  font-size: 1.25em; /*1.25 times the font size of the parent element*/
+}
+demohexcolor {
+  color: #ff7b00;
+}

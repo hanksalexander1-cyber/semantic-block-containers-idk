@@ -1,0 +1,49 @@
+body {
+  background-color: #0b0c10;
+}
+
+header {
+  font-size: 40px;
+  padding: 10px;
+  text-align: center;
+  background-color: #1f2833;
+}
+
+#paragraph {
+  font-size: 20px;
+  margin: 0 auto;
+  max-width: 1400px;
+  text-align: justify;
+  color: #ffffff;
+}
+
+header h2 {
+  font-style: italic;
+}
+header p {
+  font-size: 25px;
+  margin: 0 auto;
+  max-width: 1600px;
+  text-align: justify;
+}
+nav {
+  text-align: center;
+}
+ul {
+  display: flex;
+  gap: 30px;
+  list-style-type: none;
+  background-color: rgba(69, 243, 255, 0.25);
+}
+main ul {
+  background-color: black;
+}
+a {
+  color: #0b0c10;
+}
+aside {
+  background-color: rgba(210, 105, 30, 0.666);
+  p {
+    color: white;
+  }
+}
